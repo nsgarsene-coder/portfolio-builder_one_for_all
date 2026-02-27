@@ -77,7 +77,7 @@ Tout point de la page est interactif. Un clic droit n'importe où ouvre un menu 
 
 ---
 
-## 🛠️ Stack Technique
+##  Stack Technique
 
 | Couche | Technologies |
 |--------|-------------|
